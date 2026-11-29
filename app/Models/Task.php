@@ -9,6 +9,7 @@ use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
 use Illuminate\Database\Eloquent\Relations\HasMany;
+use Illuminate\Database\Eloquent\Builder;
 
 class Task extends Model
 {
@@ -55,5 +56,10 @@ class Task extends Model
     public function approvalHistories(): HasMany
     {
         return $this->hasMany(ApprovalHistory::class);
+    }
+
+    public function scopeOfStatus(Builder $query, ?TaskStatus $status): Builder
+    {
+        return $query->when($status, fn(Builder $q) => $q->where('status', $status));
     }
 }
