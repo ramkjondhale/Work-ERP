@@ -24,6 +24,10 @@
             <div class="app-content">
                 <div class="container-fluid">
                     @yield('content')
+
+                    @if (session('success'))
+                        <div class="alert alert-success">{{ session('success') }}</div>
+                    @endif
                 </div>
             </div>
         </main>
