@@ -11,7 +11,6 @@
 <body class="hold-transition sidebar-mini">
     <div class="wrapper">
 
-        {{-- Top navbar --}}
         <nav class="main-header navbar navbar-expand navbar-white navbar-light">
             <ul class="navbar-nav">
                 <li class="nav-item">
@@ -27,7 +26,6 @@
             </ul>
         </nav>
 
-        {{-- Sidebar --}}
         <aside class="main-sidebar sidebar-dark-primary elevation-4">
             <a href="#" class="brand-link">
                 <i class="fas fa-industry brand-image ml-3"></i>
@@ -59,7 +57,6 @@
             </div>
         </aside>
 
-        {{-- Page content --}}
         <div class="content-wrapper">
             <section class="content-header">
                 <div class="container-fluid">
@@ -76,8 +73,9 @@
         <footer class="main-footer">
             <strong>Work ERP</strong> &copy; {{ date('Y') }}
         </footer>
-
     </div>
+
     @stack('scripts')
+
 </body>
 </html>
