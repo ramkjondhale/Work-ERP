@@ -1,10 +1,19 @@
 <?php
 
-use App\Http\Controllers\DashboardController;
 use Illuminate\Support\Facades\Route;
+use App\Http\Controllers\WorkERPController;
 
-Route::get('/', function () {
-    return view('welcome');
-});
+Route::get('/dashboard', [WorkERPController::class, 'dashboard'])
+    ->name('dashboard');
 
-Route::get('/dashboard', [DashboardController::class, 'index'])->name('dashboard');
+Route::get('/projects', [WorkERPController::class, 'projects'])
+    ->name('projects.index');
+
+Route::get('/tasks', [WorkERPController::class, 'tasks'])
+    ->name('tasks.index');
+
+Route::get('/kanban', [WorkERPController::class, 'kanban'])
+    ->name('kanban.index');
+
+Route::get('/users', [WorkERPController::class, 'users'])
+    ->name('users.index');
