@@ -16,13 +16,13 @@
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a href="{{ route('projects.index') }}" class="nav-link">
+                    <a href="{{ route('users.index') }}" class="nav-link">
                         <i class="nav-icon fas fa-users"></i>
                         <p>Users</p>
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a href="{{ route('kanban.index') }}" class="nav-link">
+                    <a href="{{ route('projects.index') }}" class="nav-link">
                         <i class="nav-icon fas fa-project-diagram"></i>
                         <p>Projects</p>
                     </a>
@@ -34,7 +34,7 @@
                     </a>
                 </li>
                 <li class="nav-item">
-                    <a href="{{ route('users.index') }}" class="nav-link">
+                    <a href="{{ route('kanban.index') }}" class="nav-link">
                         <i class="nav-icon fas fa-check-circle"></i>
                         <p>Kanban</p>
                     </a>
