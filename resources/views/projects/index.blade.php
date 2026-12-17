@@ -6,9 +6,9 @@
         <div class="card-header">
             <h3 class="card-title">Project List</h3>
             <div class="card-tools">
-                <button class="btn btn-primary btn-sm">
+                <a href="{{ route('projects.create') }}" class="btn btn-primary btn-sm">
                     Add Project
-                </button>
+                </a>
             </div>
         </div>
 
