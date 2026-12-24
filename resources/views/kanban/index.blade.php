@@ -1,5 +1,8 @@
 @extends('layouts.app')
-@section('title', 'Kanban Board')
+@section('title', 'Kanban Board | Work ERP')
+@section('page-title', 'Kanban Board')
+@section('breadcrumb', 'Kanban Board')
+
 @section('content')
     @php
         $columns = ['Pending', 'In Progress', 'Completed'];

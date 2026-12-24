@@ -1,5 +1,8 @@
 @extends('layouts.app')
-@section('title', 'Users')
+@section('title', 'Users | Work ERP')
+@section('page-title', 'Users')
+@section('breadcrumb', 'Users')
+
 @section('content')
     <div class="card">
         <div class="card-header">
