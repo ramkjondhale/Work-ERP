@@ -18,6 +18,13 @@
             @include('layouts.partials.page-header')
             <div class="app-content">
                 <div class="container-fluid">
+                    @if (session()->has('success'))
+                        <div class="alert alert-success alert-dismissible fade show">
+                            {{ session('success') }}
+                            <button type="button" class="btn-close" data-bs-dismiss="alert">
+                            </button>
+                        </div>
+                    @endif
                     @yield('content')
                 </div>
             </div>
