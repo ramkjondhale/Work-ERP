@@ -1,5 +1,6 @@
 <?php
 
+use App\Http\Controllers\TaskController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/dashboard', function () {
@@ -48,3 +49,5 @@ Route::view('/login', 'auth.login')->name('login');
 Route::post('/demo-submit', function () {
     return back()->with('success', 'Form submitted successfully.');
 })->name('demo.submit');
+
+Route::resource('tasks', TaskController::class);
